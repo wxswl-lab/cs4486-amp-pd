@@ -1,4 +1,2 @@
-model,n,error,history_n,smape_plus_1
-Target calendar only,12697,819888.3330362429,0,64.57339001624344
-Prior UPDRS weighted forecast,12697,511293.77624136396,9868,40.268864790215325
-Prior UPDRS carry-forward,12697,517894.25074691424,9868,40.78870999030592
+model,n,history_n,smape_plus_1,without_history_n
+Prior UPDRS weighted forecast,12697,9868,40.27,2829
