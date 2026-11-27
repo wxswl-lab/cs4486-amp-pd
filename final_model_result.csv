@@ -1,2 +1,6 @@
-model,n,history_n,smape_plus_1,without_history_n
-Prior UPDRS weighted forecast,12697,9868,40.27,2829
+model,scenario,n,smape_plus_1
+SMAPE+1,union,22335,56.388947
+SMAPE+1,filtered,22216,54.370037
+SMAPE+1,separate,22216,54.131958
+SMAPE+1,half,22278,55.573959
+SMAPE+1,sparse,12639,63.725968
