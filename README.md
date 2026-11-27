@@ -55,4 +55,4 @@ The run also writes the patient folds and `final_model_breakdown.csv` (error sum
 
 The standalone submission notebook distributed with this update contains the same prediction code as `run_followup_experiments.py`. Attach the official competition data and run all cells in a competition-compatible Kaggle notebook. With the repository script available there, the equivalent entry point is `python run_followup_experiments.py PATH_TO_DATA --submit`.
 
-[Team Kaggle notebook](https://www.kaggle.com/code/minhongwei/amp-pd) · [Competition leaderboard](https://www.kaggle.com/competitions/amp-parkinsons-disease-progression-prediction/leaderboard)
+[Team Kaggle notebook](https://www.kaggle.com/code/minhongwei/amp-pd-smape-plus-1-final) · [Competition leaderboard](https://www.kaggle.com/competitions/amp-parkinsons-disease-progression-prediction/leaderboard)
